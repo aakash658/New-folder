@@ -1,0 +1,128 @@
+.hero-title {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.hero-text {
+    color: #555;
+    max-width: 500px;
+}
+
+.hero-btn {
+    background: rgb(90, 45, 45);
+    color: white;
+    padding: 10px 25px;
+}
+
+.hero-btn:hover {
+    background: #333;
+    color: white;
+}
+
+/* ABOUT TITLE */
+.about-title {
+    font-size: 80px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.about-text {
+    color: #444;
+    line-height: 1.8;
+}
+
+
+/* BUTTON HOVER */
+.about-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.exp-title {
+    font-size: 70px;
+    font-weight: 700;
+}
+
+.line {
+    width: 0;
+    height: 2px;
+    background: black;
+    margin-top: 10px;
+
+    animation: lineGrow 2s forwards;
+}
+
+
+.edu-title {
+    font-size: 80px;
+    font-weight: 700;
+}
+
+.edu-sub {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.edu-item {
+    text-align: center;
+    margin: 80px 0;
+}
+
+/* LINE */
+
+.edu-line {
+    width: 0;
+    height: 1px;
+    background: #000;
+    margin: 25px auto;
+
+    animation: lineGrow 2s forwards;
+}
+
+/* ANIMATION */
+
+@keyframes lineGrow {
+
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 80%;
+    }
+
+}
+
+.ach-title {
+    font-size: 70px;
+    font-weight: 700;
+}
+
+.ach-sub {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.ach-line {
+    width: 100%;
+    height: 1px;
+    background: #000;
+    opacity: 0.4;
+    margin: 20px 0;
+}
+
+.footer-section {
+    background: #111;
+}
+
+.social-icon {
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    color: #0d6efd;
+}
